@@ -27,6 +27,8 @@ flowchart LR
 
 ## Repository Contents
 
+- [`examples/rbac-middleware.ts`](examples/rbac-middleware.ts) — Server-side default-deny RBAC helper & response sanitizer (TypeScript / Cloudflare Workers)
+- [`examples/whatsapp-pitch.ts`](examples/whatsapp-pitch.ts) — 1-tap mobile WhatsApp pitch message & share-link formatter
 - [`schema/d1_erp_blueprint.sql`](schema/d1_erp_blueprint.sql) — Sanitized Cloudflare D1 schema for sales documents, fulfillment, warranties, and RBAC
 - [`rbac/permissions_matrix.json`](rbac/permissions_matrix.json) — Example role-permission matrix separating Admin, Sales, Finance, and Investor views
 
