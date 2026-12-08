@@ -1,0 +1,45 @@
+{
+  "enforcement": "server-side middleware (default-deny)",
+  "propagation_window_seconds": 60,
+  "roles": {
+    "ADMIN": [
+      "inventory.read_public",
+      "inventory.read_cost",
+      "inventory.mark_sold",
+      "sales.pitch_whatsapp",
+      "sales.quote_create",
+      "sales.invoice_issue",
+      "sales.invoice_lock",
+      "fulfillment.dispatch",
+      "fulfillment.warranty_manage",
+      "finance.ledger_read",
+      "finance.ledger_write",
+      "analytics.executive_overview",
+      "analytics.supplier_intelligence",
+      "system.rbac_manage",
+      "system.pipeline_trigger",
+      "system.audit_logs",
+      "system.evolution_private",
+      "crm.customer_manage"
+    ],
+    "SALES": [
+      "inventory.read_public",
+      "inventory.mark_sold",
+      "sales.pitch_whatsapp",
+      "sales.quote_create",
+      "fulfillment.dispatch",
+      "crm.customer_manage"
+    ],
+    "FINANCE": [
+      "sales.invoice_issue",
+      "sales.invoice_lock",
+      "finance.ledger_read",
+      "finance.ledger_write",
+      "analytics.executive_overview"
+    ],
+    "INVESTOR": [
+      "analytics.executive_overview",
+      "finance.ledger_read"
+    ]
+  }
+}
